@@ -1,0 +1,4 @@
+method,accuracy,macro_precision,macro_recall,macro_f1,roc_auc_macro_ovr,recall_benign,recall_malignant,recall_normal,params,train_time_s
+ResNet18 (fine-tuned),0.8421,0.8475,0.8539,0.8471,0.9577,0.8281,0.8387,0.8947,11178051,317.0
+EfficientNet-B0 (fine-tuned),0.8333,0.8222,0.8376,0.8291,0.9483,0.8438,0.7742,0.8947,4011391,279.9
+HOG + SVM (RBF),0.7105,0.7536,0.6204,0.6556,0.8451,0.8594,0.5806,0.4211,24300,35.6
